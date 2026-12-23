@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{4008f24b-bad9-491f-8f95-148622dfdbca}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs>
+        <tab verticallayout="true" id="{14abc2e0-425a-4064-9c0c-b9f8ef37b399}" IsUserDefined="1">
+          <labels>
+            <label description="全般" languagecode="1041" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{5c52366e-e2b2-4e1d-9f11-e3bd471562b6}">
+                  <labels>
+                    <label description="全般" languagecode="1041" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{dae0f323-1407-4211-add2-5f66eae89c60}">
+                        <labels>
+                          <label description="Title" languagecode="1041" />
+                        </labels>
+                        <control id="ya_title" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="ya_title" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{f619cd90-cd88-59d9-8fa0-6d1f586ede6a}">
+                        <labels><label description="Description" languagecode="1041" /></labels>
+                        <control id="ya_description" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="ya_description" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{ca9cacba-d00b-540d-89f1-10250a2b31c6}">
+                        <labels><label description="Deadline" languagecode="1041" /></labels>
+                        <control id="ya_deadline" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="ya_deadline" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{c2da0ffd-0050-5134-8160-d286dc857afc}">
+                        <labels><label description="WorkProgress" languagecode="1041" /></labels>
+                        <control id="ya_workprogress" classid="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}" datafieldname="ya_workprogress" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{9f39365b-0747-5ad6-8d6b-069a720ef7a7}">
+                        <labels><label description="Index" languagecode="1041" /></labels>
+                        <control id="ya_index" classid="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}" datafieldname="ya_index" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{813a9959-c28b-4941-9562-342d96ee1be3}">
+                        <labels>
+                          <label description="所有者" languagecode="1041" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="情報" languagecode="1041" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="このエンティティ用のフォームです。" languagecode="1041" />
+    </Descriptions>
+  </systemform>
+</forms>
