@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{ab40718e-d3d3-4c38-bff6-10a1c28a6f41}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="ya_title" select="1" icon="1" preview="1">
+        <row name="result" id="ya_todoitemid">
+          <cell name="ya_title" width="300" />
+          <cell name="createdon" width="125" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>1</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="ya_todoitem">
+          <attribute name="ya_todoitemid" />
+          <attribute name="ya_title" />
+          <attribute name="createdon" />
+          <order attribute="ya_title" descending="false" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="ToDoItemの高度な検索ビュー" languagecode="1041" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>
